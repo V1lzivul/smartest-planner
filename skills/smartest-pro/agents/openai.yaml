@@ -1,0 +1,4 @@
+interface:
+  display_name: "SMARTEST v7 Pro"
+  short_description: "Адаптивная постановка для исследований и проектов"
+  default_prompt: "Используй $smartest-pro. Составь паспорт по моей цели и проверь выполнимость срока."

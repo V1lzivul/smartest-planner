@@ -1,0 +1,4 @@
+interface:
+  display_name: "SMARTEST v7 Full"
+  short_description: "Подробное задание для передачи другой команде"
+  default_prompt: "Используй $smartest-full. Составь паспорт по моей цели и проверь выполнимость срока."

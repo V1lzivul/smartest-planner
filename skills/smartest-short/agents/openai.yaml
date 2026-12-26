@@ -1,0 +1,4 @@
+interface:
+  display_name: "SMARTEST v7 Short"
+  short_description: "Быстрый паспорт по явным требованиям"
+  default_prompt: "Используй $smartest-short. Составь паспорт по моей цели и проверь выполнимость срока."
